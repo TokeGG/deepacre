@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Deepacre</title>
+<style>
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0d0f1a; color: #f3e6c8; font: 15px/1.5 ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace; }
+#canvas { position: absolute; display: block; outline: none; touch-action: none; }
+#wait { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 24px; box-sizing: border-box; text-align: center;
+	background: linear-gradient(#2b4a63 0 34%, #3f7a3c 34% 35.2%, #4a3026 35.2% 37%, #2c1d1c 37% 72%, #1b1522 72%); transition: opacity .35s; }
+#wait.gone { opacity: 0; pointer-events: none; }
+#wait img { width: min(560px, 82vw); image-rendering: pixelated; }
+#bar { width: min(420px, 78vw); height: 18px; padding: 3px; box-sizing: border-box; background: #14121f; border: 3px solid #7a4a32; }
+#fill { height: 100%; width: 0; background: #f0b541; transition: width .2s; }
+#word { min-height: 1.5em; }
+#keys { color: #c9b79a; max-width: 36em; }
+#keys b { color: #f0b541; font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { #fill, #wait { transition: none; } }
+</style>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+</head>
+<body>
+<canvas id="canvas" tabindex="0">This browser cannot show the game. A current Chrome, Edge, Firefox or Safari can.</canvas>
+<div id="wait">
+	<img src="logo.png" alt="Deepacre">
+	<div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"><div id="fill"></div></div>
+	<div id="word" role="status">Fetching the valley</div>
+	<div id="keys"><b>A D</b> walk &nbsp; <b>Shift</b> dash &nbsp; <b>Space</b> jump &nbsp; <b>E</b> use &nbsp; <b>W S</b> climb &nbsp; <b>Mouse</b> dig and aim &nbsp; <b>Esc</b> menu</div>
+</div>
+<noscript>The game needs JavaScript to run.</noscript>
+<script src="index.js"></script>
+<script>
+const CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":16999896,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4}, THREADS = false;
+const canvas = document.getElementById('canvas'), wait = document.getElementById('wait'), word = document.getElementById('word'), bar = document.getElementById('bar'), fill = document.getElementById('fill');
+
+// The game is drawn at a whole number of screen pixels to each of its own, one size up, and eased down to fit: it fills any window and no pixel comes out fatter than its neighbour.
+function fit() {
+	const d = window.devicePixelRatio || 1, w = window.innerWidth, h = window.innerHeight;
+	const s = Math.max(0.25, Math.min(w * d / 640, h * d / 360)), near = Math.round(s), even = near > 0 && Math.abs(s - near) < 0.02, n = Math.min(6, Math.max(1, even ? near : Math.ceil(s)));
+	if (canvas.width !== 640 * n) { canvas.width = 640 * n; canvas.height = 360 * n; }
+	const cw = (even ? near : s) * 640 / d, ch = cw * 9 / 16;
+	canvas.style.width = cw + 'px'; canvas.style.height = ch + 'px'; canvas.style.left = Math.max(0, Math.floor((w - cw) / 2)) + 'px'; canvas.style.top = Math.max(0, Math.floor((h - ch) / 2)) + 'px';
+	canvas.style.imageRendering = even ? 'pixelated' : 'auto';
+}
+fit();
+window.addEventListener('resize', fit); document.addEventListener('fullscreenchange', fit);
+canvas.addEventListener('contextmenu', e => e.preventDefault());
+
+function sorry(text) { word.textContent = text; bar.style.visibility = 'hidden'; }
+const missing = Engine.getMissingFeatures({ threads: THREADS });
+if (missing.length) {
+	sorry('This browser is missing something the game needs: ' + missing.join(', ') + '. A current Chrome, Edge, Firefox or Safari will do.');
+} else {
+	new Engine(CONFIG).startGame({ onProgress(at, all) {
+		if (!(all > 0)) return;
+		const p = Math.min(100, Math.round(at / all * 100));
+		fill.style.width = p + '%'; bar.setAttribute('aria-valuenow', p);
+		word.textContent = p < 100 ? 'Fetching the valley: ' + p + '%' : 'Waking it up';
+	} }).then(() => { fit(); wait.classList.add('gone'); setTimeout(() => wait.remove(), 500); canvas.focus(); }, e => { console.error(e); sorry('It would not start: ' + (e && e.message || e)); });
+}
+</script>
+</body>
+</html>
+
