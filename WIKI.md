@@ -1,10 +1,10 @@
 # Deepacre wiki
 
-Everything in the game, counted from its own files. Version 0.9.5. The [web version](https://tokegg.github.io/deepacre/wiki/) has pictures of all of it, a search, a playtime calculator and a price list for the forge.
+Everything in the game, counted from its own files. Version 0.9.6. The [web version](https://tokegg.github.io/deepacre/wiki/) has pictures of all of it, a search, a playtime calculator and a price list for the forge.
 
 ![The valley cut open: a hollow tree, its roots and two buried rooms](wiki/hero_small.webp)
 
-**Contents:** [How much is in it](#how-much-is-in-it), [How long it takes](#how-long-it-takes), [Bosses](#bosses), [Creatures](#creatures), [Biomes](#biomes), [Rooms](#rooms), [Gear](#gear), [Items](#items), [Recipes](#recipes), [Furniture and treasure](#furniture-and-treasure), [Orchard and farm](#orchard-and-farm), [People, goals and events](#people-goals-and-events), [How this was counted](#how-this-was-counted)
+**Contents:** [How much is in it](#how-much-is-in-it), [How long it takes](#how-long-it-takes), [The night line](#the-night-line), [Bosses](#bosses), [Creatures](#creatures), [Biomes](#biomes), [Rooms](#rooms), [Gear](#gear), [Items](#items), [Recipes](#recipes), [Furniture and treasure](#furniture-and-treasure), [Orchard and farm](#orchard-and-farm), [People, goals and events](#people-goals-and-events), [How this was counted](#how-this-was-counted)
 
 ## How much is in it
 
@@ -12,9 +12,9 @@ Everything in the game, counted from its own files. Version 0.9.5. The [web vers
 
 | What | How many | How that is made up |
 |---|---|---|
-| Different bosses | 168 | 28 body plans, 6 of each. Plus one story boss, the kiln beast |
-| With coats and moods counted | 47,040 | 168 × 40 materials × 7 moods |
-| Names | 1,200 | 20 titles × 60 surnames, and 79 epithets |
+| Different bosses | 3,002 | 38 body plans, 79 of each. Plus one story boss, the kiln beast |
+| With coats and moods counted | 840,560 | 3,002 × 40 materials × 7 moods |
+| Names | 1,200 | 20 titles × 60 surnames, and 99 epithets |
 | Attacks | 18 | 8 of them belong to one family of bosses only |
 | Ranks | 9 | 700 life at rank 1, 15,200 at rank 9 |
 | Poses drawn for each | 18 |  |
@@ -24,9 +24,9 @@ Everything in the game, counted from its own files. Version 0.9.5. The [web vers
 
 | What | How many | How that is made up |
 |---|---|---|
-| Different creatures | 1,260 | 28 body plans, 45 of each |
+| Different creatures | 5,016 | 38 body plans, 132 of each |
 | And the first seven | 7 | they still live near the surface |
-| With coats and moods counted | 589,680 | every material and mood that can go together |
+| With coats and moods counted | 2,347,488 | every material and mood that can go together |
 | Ways of fighting | 10 |  |
 | Moods | 11 | four of them add an attack |
 | Poses drawn for each | 13 |  |
@@ -54,20 +54,20 @@ Everything in the game, counted from its own files. Version 0.9.5. The [web vers
 
 | What | How many | How that is made up |
 |---|---|---|
-| Different pieces | 418 | 217 for floors, 42 that give light, 36 for walls, 123 treasures |
+| Different pieces | 450 | 228 for floors, 52 that give light, 41 for walls, 129 treasures |
 | Materials, colours, finishes | 20, 24, 10 |  |
-| All combinations | 2,006,400 | 418 × 20 × 24 × 10 |
+| All combinations | 2,160,000 | 418 × 20 × 24 × 10 |
 
 
 ### Rooms
 
 | What | How many | How that is made up |
 |---|---|---|
-| Rooms in a new valley | about 231 | 2 are made by hand, the rest are rolled |
-| Added with every new country | about 51 | and ten more for every layer below |
-| Kinds of room | 101 | 320 names for them |
-| Room names | 499,200 | 60 × 320 × 26 |
-| Different floor plans in a test of 60,000 | 59,960 | so about one in 1,500 repeats a plan, with other contents |
+| Rooms in a new valley | about 429 | 2 are made by hand, the rest are rolled |
+| Added with every new country | about 98 | and ten more for every layer below |
+| Kinds of room | 209 | 644 names for them |
+| Room names | 1,004,640 | 60 × 644 × 26 |
+| Different floor plans in a test of 20,000 | 19,997 | so about one in 1,500 repeats a plan, with other contents |
 
 
 ### Biomes
@@ -102,13 +102,13 @@ The game never ends, so it depends on where you call it finished.
 
 | Finish line | Perfect play | Skilled rush | Taking your time |
 |---|---|---|---|
-| Roll the story's credits | 13 min | 1 h | 20 h |
-| One blade to tier 50 | 1.1 h | 8 h | 38 h |
-| All 21 pieces to tier 50 | 4.7 h | 22 h | 87 h |
-| See every creature and boss drawing, on top of that | 20 h | 93 h | 484 h |
+| Light all ten lamps and see the end of the story | 8.7 h | 15 h | 36 h |
+| One blade to tier 50 | 8.7 h | 15 h | 39 h |
+| All 21 pieces to tier 50 | 8.7 h | 23 h | 90 h |
+| See every creature and boss drawing, on top of that | 73 h | 465 h | 1,691 h |
 
-- **Shortest:** nobody can roll the credits before **13 min 3 s**, because the night train only leaves after seven in the evening. All 21 pieces of gear to tier 50 take at least about **4.7 h**.
-- **Longest:** taking your time, all the gear is about **87 h**, and every creature and boss as well about **484 h**. After that the valley still goes on.
+- **Shortest:** nobody can see the end of the story in under **8.7 hours**, because the night train takes one finished job an evening and there are forty. Tier 50 waits for the tenth lamp, so all 21 pieces of gear take at least **8.7 h**.
+- **Longest:** taking your time, all the gear is about **90 h**, and every creature and boss as well about **1,691 h**. After that the valley still goes on.
 
 **The equation**
 
@@ -130,24 +130,64 @@ What a full set of gear takes:
 | Get going: tools, first trees, star iron | 1 | 900 | 14,400 | 90,000 |
 | Bosses beaten | 189 | 18.343 | 77.7 | 352.1 |
 | Creatures beaten | 2,244 | 0.86 | 4 | 14 |
-| Rooms opened and emptied | 348 | 2.5 | 30 | 120 |
+| Rooms opened and emptied | 440 | 2.5 | 30 | 120 |
 | Tiles dug | 16,808 | 0.048 | 0.4 | 1.5 |
 | Fish landed | 840 | 5.95 | 8 | 15 |
 | Trees felled | 1,132 | 0.9 | 3 | 10 |
 | Bushes cut | 941 | 0.3 | 2 | 8 |
 | Trees planted | 409 | 0.7 | 5 | 30 |
 | Beds harvested | 892 | 0.5 | 2 | 6 |
-| Boulders broken | 243 | 0.7 | 3 | 8 |
+| Boulders broken | 316 | 0.7 | 3 | 8 |
 | Meals eaten while hurt | 968 | 0.3 | 0.5 | 2 |
 | Things made and forged | 4,722 | 0.1 | 0.3 | 1 |
 | Nights slept to turn the day | 97 | 8.1 | 45 | 0 |
 
 
+## The night line
+
+The story is a railway under the game: ten stops, ten lamps, three jobs at each and then whatever has the lamp. The night train takes one finished job an evening, from seven. Stops can be visited by coach once they are open.
+
+| Stop | Counts from | Jobs | Who has the lamp | Roots then reach | Forge then goes to |
+|---|---|---|---|---|---|
+| 1. Lantern Halt | 0 m | Clear the first mile of tunnel; Find the first lost passengers; Put three lamps on the platform | Old Wick, 1,540 life | 138 m | tier 14 |
+| 2. Bakers' Cross | 30 m | Breakfast for the track gang; Follow the smell to Gran's counter; Find whatever has been at the flour | Unclaimed, 1,540 life | 198 m | tier 18 |
+| 3. Seedling Road | 60 m | Plant eight trees past the glass desert; Find the ones who tried to walk; Keep the creatures off the saplings | Mother Bramblejack, 2,640 life | 278 m | tier 22 |
+| 4. The Glasshouse | 100 m | Four hundred panes; Meet twenty creatures nobody has drawn; Something for every wall | The Signalwoman, 4,180 life | 398 m | tier 26 |
+| 5. Claybank | 170 m | Bricks for the engine shed; Move two elders out of the tea room; Take your gear five tiers further | Coalscuttle Jack, 6,160 life | 518 m | tier 30 |
+| 6. Long Water | 284 m | Find the letters he never posted; Find the two who knew him; Sails and lines for the ferry | Slow Margaret, 8,800 life | 638 m | tier 34 |
+| 7. The Hollow Ballroom | 400 m | Furnish the ballroom; Play the band back into tune; A supper for two hundred | Lady Paddlewick, 12,540 life | 758 m | tier 38 |
+| 8. Star Stair | 520 m | Follow the light that moves; Answer the light; Take your gear eight tiers further | The Cinder Aunt, 17,600 life | 878 m | tier 42 |
+| 9. Hollowroot Yard | 640 m | Find the ones who have seen him; Move three elders off the roots; Keep watch while Sella looks | Grandfather Tangle, 24,200 life | 938 m | tier 46 |
+| 10. The Last Stop | 760 m | Follow the other set of footprints; Rails, all the way to the end; Find the last of the thirty-one | The Eleven-Forty, 33,440 life | 998 m | tier 50 |
+
+
+| Reward for a lamp, one of three each time | What it does |
+|---|---|
+| The ferryman's knot | Fish come up two at a time |
+| Conductor's whistle | Call the coach from anywhere above ground: it is in the menu |
+| The express | Dash underground as well, and in the air |
+| The surveyor's map | The map draws rooms nobody has opened yet, near any you have |
+| The fifth bell | Every fifth blow lands four times as hard |
+| Quick fingers | Pots, chests and loose finds open themselves as you walk past |
+| Hobnailed boots | Kick off a wall to jump again, as often as there are walls |
+| A light that follows | A small lamp goes with you, and burns whatever comes near |
+| Guard's van | Animals and hives give you double |
+| The night shift | From seven in the evening you hit half as hard again |
+| The return half | Once a day, what should have been the end of you isn't |
+| Second helpings | Food mends twice as much |
+| Sella's apron | What you pick is sown again at once, if you have the seed |
+| Standing room only | With three hearts or fewer you hit twice as hard |
+| The guard's elbow | Whatever hits you is hit back, twice as hard as you could |
+| The toll gate | Every creature you beat pays you five coins |
+| Left and right luggage | Every chest holds twice as much |
+| The porter's wings | One more jump in the air, on top of any your boots give you |
+
+
 ## Bosses
 
-Nearly every stretch of the deep has one, asleep until you wake it. The game calls them elders. 168 drawings: 28 body plans, six of each.
+Nearly every stretch of the deep has one, asleep until you wake it. The game calls them elders. 3002 drawings: 38 body plans, 79 of each.
 
-![All 168 bosses](wiki/wall_bosses.png)
+![Six of each boss](wiki/wall_bosses.png)
 
 | Rank | Life | Hearts a hit | Trophy | Great parts | Coins |
 |---|---|---|---|---|---|
@@ -164,20 +204,20 @@ Nearly every stretch of the deep has one, asleep until you wake it. The game cal
 
 | Attack only they have | Who | What to do |
 |---|---|---|
-| Boulder | apes, crabs, golems, moles, shellbacks | Rolls stones along the floor. Jump them. |
-| Spores | automatons, floaters, sprouts, toadstools | Leaves puddles that burn. Stand between them. |
-| Flurry | birds, imps, knights, striders | Steps and stabs, one after another. Back away, then answer. |
-| Stampede | beasts, crawlers, stags | Runs wall to wall, more than once. Jump it each time. |
-| Breath | drakes, maws, serpents | Breathes along the floor and up. Get behind it. |
-| Bounce | walking fish, hoppers, slimes | Comes down three times running. Run under it. |
-| Blink | flyers, ghosts, owls | Goes, and comes back behind you. Turn round. |
+| Boulder | apes, crabs, gargoyles, golems, moles, shellbacks, walking trees | Rolls stones along the floor. Jump them. |
+| Spores | automatons, floaters, octopuses, sprouts, toadstools | Leaves puddles that burn. Stand between them. |
+| Flurry | birds, imps, knights, mantises, striders | Steps and stabs, one after another. Back away, then answer. |
+| Bounce | walking fish, hands, hoppers, slimes, totems | Comes down three times running. Run under it. |
+| Blink | flyers, ghosts, jesters, owls, scarecrows | Goes, and comes back behind you. Turn round. |
+| Stampede | beasts, runaway carts, crawlers, stags | Runs wall to wall, more than once. Jump it each time. |
+| Breath | drakes, hydras, maws, serpents | Breathes along the floor and up. Get behind it. |
 | Sting | mimics, scorpions, spiders | Strikes where you stood a moment ago. Keep moving. |
 
 A blow that misses leaves it dazed, and dazed hits count double. It changes at two thirds and at one third of its life. It is back 18 minutes after you beat it, 12% tougher each time, up to ten times.
 
 ## Creatures
 
-1,260 of them: 28 body plans, 45 of each. The picture shows the first ten of every plan.
+5,016 of them: 38 body plans, 132 of each. The picture shows the first ten of every plan.
 
 ![Ten of each creature](wiki/wall_creatures.png)
 
@@ -187,21 +227,29 @@ A blow that misses leaves it dazed, and dazed hits count double. It changes at t
 | Automatons | Lobs: throws something up and over that bursts where it lands | ×1.5 | ×0.9 | carapace |
 | Beasts | Swings: raises an arm and brings it down | ×1 | ×1.15 | hide |
 | Birds | Swings: raises an arm and brings it down | ×0.8 | ×1.5 | hide |
+| Runaway carts | Charges: lowers its head and runs until it meets a wall. Jump it | ×1.2 | ×1.4 | carapace |
 | Crabs | Guards: its shell faces you. Hit it from behind, or while it rests | ×1.2 | ×1.2 | carapace |
 | Crawlers | Crawls: walks at you. Touching it hurts | ×1.6 | ×1.3 | carapace |
 | Drakes | Shoots: throws a hot shot straight at you | ×0.8 | ×1.5 | hide |
 | Walking fish | Leaps: crouches, then jumps | ×1 | ×0.9 | hide |
 | Floaters | Drifts: floats through walls towards you | ×1.2 | ×0.8 | essence |
 | Flyers | Drifts: floats through walls towards you | ×0.8 | ×1.7 | essence |
+| Gargoyles | Leaps: crouches, then jumps | ×1.5 | ×1 | carapace |
 | Ghosts | Drifts: floats through walls towards you | ×1.3 | ×1.1 | essence |
 | Golems | Slams: heavy and slow, with a blow that shakes the floor | ×0.9 | ×0.9 | carapace |
+| Hands | Leaps: crouches, then jumps | ×1 | ×1.3 | hide |
 | Hoppers | Leaps: crouches, then jumps | ×1.1 | ×1 | hide |
+| Hydras | Shoots: throws a hot shot straight at you | ×0.9 | ×0.8 | hide |
 | Imps | Swings: raises an arm and brings it down | ×1 | ×1.1 | hide |
+| Jesters | Lobs: throws something up and over that bursts where it lands | ×0.9 | ×1.4 | essence |
 | Knights | Swings: raises an arm and brings it down | ×1.5 | ×0.9 | carapace |
+| Mantises | Swings: raises an arm and brings it down | ×0.8 | ×1.4 | carapace |
 | Maws | Burrows: goes under the floor and comes up beneath you. Watch for the mound | ×1.7 | ×0.8 | essence |
 | Mimics | Leaps: crouches, then jumps | ×1.3 | ×1.1 | carapace |
 | Moles | Burrows: goes under the floor and comes up beneath you. Watch for the mound | ×1.1 | ×1 | hide |
+| Octopuses | Lobs: throws something up and over that bursts where it lands | ×1.2 | ×1 | essence |
 | Owls | Leaps: crouches, then jumps | ×1.1 | ×1 | hide |
+| Scarecrows | Swings: raises an arm and brings it down | ×1.1 | ×0.9 | hide |
 | Scorpions | Swings: raises an arm and brings it down | ×1 | ×1.2 | carapace |
 | Serpents | Swings: raises an arm and brings it down | ×0.9 | ×1.2 | hide |
 | Shellbacks | Guards: its shell faces you. Hit it from behind, or while it rests | ×1.4 | ×0.8 | carapace |
@@ -211,6 +259,8 @@ A blow that misses leaves it dazed, and dazed hits count double. It changes at t
 | Stags | Charges: lowers its head and runs until it meets a wall. Jump it | ×1.1 | ×1.3 | hide |
 | Striders | Swings: raises an arm and brings it down | ×0.8 | ×1.5 | hide |
 | Toadstools | Lobs: throws something up and over that bursts where it lands | ×1 | ×1 | essence |
+| Totems | Slams: heavy and slow, with a blow that shakes the floor | ×1 | ×0.6 | carapace |
+| Walking trees | Slams: heavy and slow, with a blow that shakes the floor | ×0.9 | ×0.7 | essence |
 
 
 | Mood | Life | Speed | Drops |
@@ -361,113 +411,221 @@ A blow that misses leaves it dazed, and dazed hits count double. It changes at t
 
 ## Rooms
 
-About 231 in a new valley and about 51 more with every country. 59,960 of 60,000 rooms rolled in a test had a floor plan of their own.
+About 429 in a new valley and about 98 more with every country. 19,997 of 20,000 rooms rolled in a test had a floor plan of their own.
 
-<details><summary>101 kinds of room</summary>
+<details><summary>209 kinds of room</summary>
 
 | Kind | Called |
 |---|---|
 | Alchemist | alchemist's, gold room, still |
+| Almanac | almanac room, calendar store, room of Tuesdays |
+| Amber | amber room, resin cave, golden hollow |
 | Apothecary | apothecary, stillroom, herbalist's |
 | Aquarium | aquarium, fish hall, tide room |
 | Arcade | arcade, fairground, shooting gallery |
 | Armoury | armoury, guardroom, barracks |
 | Atrium | atrium, winter court, glass hall |
+| Attic | upside attic, box room, room above nothing |
+| Auction | auction room, going gone hall, lot store |
 | Aviary | aviary, dovecote, owl loft |
 | Bakery | bakery, cake shop, biscuit works |
+| Balloon | balloon loft, gas room, basket store |
 | Bandit | bandit camp, hideout, thieves' kitchen |
 | Bank | bank, mint, cashier's |
+| Barber | barber's, wig room, moustache parlour |
 | Barracks | bunk room, guard post, mess |
 | Baths | bath house, steam room, laundry |
+| Bats | bat loft, upside-down dormitory, guano mine |
 | Bedroom | bedroom, dormitory, nursery, attic |
+| Bellfounder | bell foundry, clapper store, tuning room |
+| Bicycles | bicycle shed, wheelwright's, bell shop |
+| Billiards | billiard room, snooker hall, chalk room |
 | Bones | bone gallery, ossuary, fossil bed, old seabed |
+| Bonsai | bonsai room, very small forest, patient garden |
+| Bowls | bowling alley, skittle cellar, ninepin room |
+| Broom | broom cupboard, bucket room, caretaker's |
+| Buffet | station buffet, bun counter, tea trolley store |
 | Burrow | hollow, burrow, den, nest |
+| Button | button works, bead vault, thimble room |
+| Canteen | canteen, works kitchen, last supper club |
+| Cards | card room, gambling den, house of cards |
+| Carousel | carousel shed, painted horses, hall of small lights |
 | Cartographer | chart room, map store, surveyor's |
 | Cellar | wine cellar, root cellar, cold store, undercroft |
+| Chandler | candle works, wick room, tallow store |
+| Chess | chess club, giant's chessboard, stalemate room |
+| Cider | cider house, windfall store, pomace pit |
 | Cinema | picture house, projection room, peep show |
 | Circus | big top, ring, clown's dressing room |
 | Cistern | cistern, reservoir, aqueduct, pump room |
 | Clock | clock hall, winding room, belfry |
 | Clockmaker | clockmaker's, spring store, cog room |
+| Coal | coal hole, stoker's mess, clinker pit |
+| Cobbler | cobbler's, boot store, single shoe room |
+| Comet | comet room, orrery, hall of near misses |
+| Coral | coral room, shell grotto, tide pool |
 | Court | courtroom, council chamber, moot hall |
+| Crown | crown room, robing room, coronation store |
 | Crypt | crypt, mausoleum, catacomb, tomb |
 | Crystal | crystal cave, geode, glittering vault |
 | Dairy | dairy, cheese store, butter room |
 | Dance | dance hall, mirror ballroom, ballet school |
+| Dentist | dentist's, tooth museum, waiting room |
 | Desert | cactus house, sand room, dune |
 | Dollmaker | dollmaker's, puppet theatre, button room |
 | Dragon | dragon's hoard, scorched hall, gold bed |
+| Drum | drum cellar, rhythm room, marching band store |
+| Dungeon | long dungeon, chain room, warden's office |
+| Dyer | dye house, colour room, vat cellar |
+| Echo | whispering gallery, echo pit, hall of coughs |
+| Egg | egg cellar, incubator, henless house |
+| Embalmer | embalmer's, jar room, quiet workshop |
 | Embassy | embassy, state room, reception |
 | Explorer | explorer's club, expedition store, base camp |
 | Festival | festival store, lantern room, parade hall |
 | Forge | star forge, furnace of the deep, smelting hall |
+| Forgery | forger's, room of copies, nearly museum |
 | Fortune | fortune teller's, reading tent, crystal room |
 | Fossil | fossil hall, bone yard, dig site |
 | Foundry | foundry, smithy, engine room, boiler house |
 | Fungus | mushroom farm, spore room, toadstool ring |
 | Garden | wood with no sky, underground garden, fern grotto |
+| Garrison | garrison, watch room, sleeping sentries |
 | Geode | great geode, prism cave, mirror cave |
 | Giant | giant's pantry, big chair, boot room |
+| Glassblower | bubble room, marble works, bottle bank |
 | Glassworks | glassworks, bead room, lens shop |
+| Gravity | room that leans, falling hall, plumb line room |
 | Greenhouse | greenhouse, winter garden, seed vault, orangery |
 | Gymnasium | gymnasium, fencing hall, wrestling pit |
 | Harbour | dry dock, boathouse, net loft |
+| Hatter | hat factory, bowler room, feather store |
 | Hermit | hermitage, hermit's cave, quiet cell |
 | Hive | honeycomb, wax works, hive |
+| Honey | honey house, mead hall, beekeeper's |
+| Hospital | cottage hospital, ward, matron's office |
 | Hunting | hunting lodge, trophy room, gun room |
 | Ice | ice house, frozen cellar, cold room |
+| Icecream | ice cream parlour, sundae school, cone works |
+| Idol | idol room, offering pit, eel temple |
+| Ink | ink well, blotting room, signature hall |
 | Insect | butterfly house, moth room, beetle drawers |
 | Inventor | inventor's, engine den, prototype room |
 | Jeweller | jeweller's, gem room, setting room |
 | Kitchen | kitchen, scullery, pantry, bakehouse |
 | Labyrinth | labyrinth, maze room, room of doors |
 | Lava | ember room, furnace mouth, ash pit |
+| Lawyer | solicitor's, will store, room of fine print |
 | Letters | post office, sorting room, letter store |
 | Library | library, reading room, archive, map room |
 | Lighthouse | lamp room, lighthouse, foghorn room |
+| Linen | linen cupboard, airing room, quilt store |
 | Locksmith | locksmith's, safe room, key store |
 | Lost | lost property, umbrella room, left luggage |
+| Luggage | trunk room, hall of suitcases, porter's lodge |
+| Magic | conjuror's, trapdoor room, rabbit store |
+| Maps | globe works, room of wrong maps, compass store |
+| Mask | mask maker's, room of faces, carnival store |
 | Menagerie | menagerie, beast house, snake house |
+| Meteor | crater, star pit, fallen sky |
+| Mill | mill, flour loft, grindstone room |
 | Mirror | mirror hall, glass gallery, echo room |
+| Mirrorsea | still lake, black water, ferryman's hut |
 | Monastery | cloister, monk's cell, scriptorium |
 | Moon | moon room, tide chamber, pale hall |
+| Moot | round table, quarrel room, voting hall |
 | Mossery | moss garden, fern cellar, damp room |
+| Mourning | mourning parlour, wreath room, black hat store |
+| Mud | mud bath, clay hole, wallow |
 | Museum | museum, cabinet of curiosities, gallery |
 | Music | practice room, organ loft, recording room |
+| Nest | enormous nest, twig hall, feather bed |
+| Newsroom | newsroom, stop press, yesterday's papers |
+| Noodle | noodle bar, soup kitchen, dumpling cellar |
 | Nursery | nursery, playroom, toy room |
 | Observatory | observatory, star room, lantern room |
+| Opera | opera house, prompter's box, costume vault |
+| Optician | optician's, spectacle store, eye room |
+| Oracle | oracle's cave, vapour room, hall of maybe |
 | Orchard | buried orchard, cider press, apple store |
+| Organ | pipe room, bellows loft, hymn store |
 | Ossuary | bone chapel, skull room, charnel |
+| Paper | paper mill, envelope room, pulp cellar |
+| Party | birthday room, surprise party, room of paper hats |
+| Pawn | pawnbroker's, three balls, redemption room |
+| Photographer | dark room, portrait studio, negative store |
+| Pickles | pickle vault, vinegar store, jam cellar |
 | Pictures | picture gallery, salon, long gallery |
+| Pilgrim | pilgrim's rest, sandal room, hostel |
 | Pirate | captain's cabin, treasure hold, wreck |
+| Poet | poet's garret, room of first lines, rhyme store |
 | Potter | pottery, kiln shed, glaze room |
 | Printer | print room, newspaper office, type foundry |
 | Prison | gaol, lock-up, oubliette |
+| Puppets | marionette loft, shadow theatre, string room |
+| Pyramid | false tomb, sand trap, painted corridor |
+| Radio | wireless room, listening post, static hall |
+| Rain | indoor rain, gutter room, drip gallery |
+| Relics | relic room, reliquary, saint's cupboard |
+| Roots | root cathedral, knotted hall, heartwood room |
+| Rope | rope walk, knot school, string library |
+| Rose | rose cellar, thorn walk, blue rose room |
+| Sailmaker | sailmaker's, canvas loft, tent store |
+| Salt | salt chapel, brine room, white gallery |
 | School | schoolroom, lecture hall, study |
 | Sculptor | sculptor's yard, plaster room, mould store |
+| Seedbank | seed bank, sprouting room, bulb cellar |
+| Shields | shield hall, heraldry room, helmet store |
 | Shipyard | slipway, sail loft, chandlery |
 | Shop | shop, market hall, arcade, grocer's |
 | Shrine | roadside shrine, offering room, spirit house |
+| Sidings | siding, carriage shed, turntable |
+| Siege | siege workshop, ram shed, bolt store |
+| Signal | lever frame, points room, signalman's rest |
+| Skating | skating rink, roller hall, skate store |
 | Sleep | dormant hall, sleeping gallery, dream room |
 | Smokehouse | smokehouse, larder, salt store |
 | Smuggler | smuggler's hole, contraband store, back room |
+| Snow | snow globe, sledge store, winter store |
+| Spice | spice store, pepper room, curry house |
 | Stable | stable, tack room, hayloft |
+| Stair | landing, back stairs, room of steps |
 | Station | platform, ticket hall, signal box, engine shed |
+| Steam | steam organ, boiler loft, whistle room |
 | Storm | storm cellar, weather room, wind tunnel |
 | Study | professor's study, surveyor's office, astronomer's den |
+| Submarine | submarine pen, periscope room, diver's locker |
 | Sun | sun room, noon chamber, bright hall |
+| Sundial | sundial cellar, shadow room, noon store |
+| Sweetshop | sweet shop, toffee kitchen, sherbet mine |
+| Swimming | swimming bath, diving board room, changing rooms |
+| Swords | sword school, scabbard store, duelling floor |
 | Tailor | tailor's, hat shop, costume store |
+| Tapestry | tapestry hall, thread room, unfinished story |
 | Tavern | taproom, tavern, alehouse |
+| Tax | tax office, department of forms, queue |
 | Tearoom | tea room, parlour, sitting room |
+| Teastore | tea warehouse, tasting room, samovar room |
+| Teeth | mouth of a cave, tooth cave, grinning rock |
+| Telegraph | telegraph office, code room, wire store |
+| Telephone | telephone exchange, switchboard, wrong number room |
 | Temple | temple, shrine, sanctum, chapel |
 | Theatre | theatre, music hall, ballroom, opera box |
 | Throne | throne room, audience hall, king's landing |
 | Tomb | king's tomb, burial chamber, painted tomb |
+| Translator | translator's, dictionary room, hall of footnotes |
 | Treasury | treasury, strongroom, counting house, vault |
+| Truffle | truffle wood, sniffing ground, oak cellar |
+| Umbrella | umbrella hospital, rain room, brolly store |
 | Vein | pocket, lode, diggings, seam |
+| Web | silk works, web gallery, spinner's hall |
+| Wedding | wedding breakfast, cake room, aisle |
+| Whale | belly of something, rib hall, whale gallery |
+| Wind | wind organ, draught room, flute cave |
 | Witch | witch's kitchen, charm room, cauldron cave |
 | Wizard | wizard's study, spell library, orb room |
 | Workshop | workshop, toymaker's, printing works, weaver's loft |
+| Worms | worm works, compost cathedral, casting room |
 
 </details>
 
@@ -904,30 +1062,30 @@ About 231 in a new valley and about 51 more with every country. 59,960 of 60,000
 
 ## Furniture and treasure
 
-418 pieces × 20 materials × 24 colours × 10 finishes = 2,006,400.
+450 pieces × 20 materials × 24 colours × 10 finishes = 2,160,000.
 
-<details><summary>For the floor (217)</summary>
+<details><summary>For the floor (228)</summary>
 
-Abacus, Altar, Amphora, Angel statue, Anvil, Armchair, Armillary, Bamboo, Bar stool, Barrel, Barrel chair, Basket, Bathtub, Bean poles, Beanbag, Bed, Bedroll, Bellows, Bench, Bicycle, Billiard table, Bird bath, Birdcage, Blackboard, Bookcase, Bunk bed, Bust, Butter churn, Cactus, Cairn, Camp chair, Card table, Cat statue, Catapult, Cello, Chair, Chaise longue, Chess table, Chest of drawers, Chopping block, Coat stand, Copper still, Coral, Corner shelf, Cot, Cradle, Crate, Daybed, Deckchair, Diving suit, Dog house, Doll's house, Dragon statue, Driftwood, Drop-leaf table, Drum, Easel, Figurehead, Filing cabinet, Flower cart, Flower pot, Flytrap, Folding screen, Footstool, Fountain, Four-poster bed, Garden arch, Garden fence, Garden gnome, Garden swing, Garden urn, Gargoyle, Glass cabinet, Glass table, Globe, Gong, Gramophone, Grindstone, Hammock, Hamper, Harp, Hat boxes, Headstone, Herb planter, High chair, High-backed chair, Horse head, Ice box, Ice cream cart, Iron gate, Ivy pillar, Jukebox, Ladder shelf, Lavender, Leaping fish, Lectern, Letter box, Lily bowl, Little carousel, Little tent, Little tree, Locker, Log seat, Long clock, Long-faced stone, Loom, Loveseat, Lute, Mangle, Maypole, Microscope, Milk churn, Moss ball, Nest bed, Night stand, Obelisk, Old anchor, Orange tree, Orrery, Owl statue, Pantry, Parasol, Pew, Piano stool, Picnic table, Pillar, Pinball table, Pipe organ, Plate camera, Plate dresser, Plinth, Potted fern, Potted palm, Potter's wheel, Printing press, Pumpkins, Puppet theatre, Rocking chair, Rocking horse, Rose bush, Round table, Rowing boat, Rug, Rune stone, Sacks, Safe, Sandcastle, Scarecrow, See-saw, Sewing machine, Shelf, Ship's cannon, Ship's wheel, Shop counter, Shop scales, Side table, Signpost, Sink, Skittles, Sled, Sleigh bed, Snake plant, Snow figure, Sofa, Sphinx, Spindle chair, Spinning wheel, Standing mirror, Step ladder, Stone hand, Stone lion, Stone turtle, Stool, Straw hive, Strongbox, Suit of armour, Suitcases, Sundial, Sunflowers, Table, Teaching skeleton, Telephone box, Telescope, Throne, Ticket booth, Tiered fountain, Toadstool seat, Tool box, Topiary, Totem, Toy windmill, Train set, Travelling trunk, Tulips, Turnstile, Typewriter, Umbrella stand, Upright piano, Urn, Vanity, Vase, Wardrobe, Washstand, Washtub, Water pump, Weather vane, Wheat sheaf, Wheelbarrow, Wine press, Wine rack, Wing chair, Wishing well, Woodpile, Work table, Workbench, Writing desk, Xylophone
-
-</details>
-
-
-<details><summary>Gives light (42)</summary>
-
-Aquarium, Beacon, Boiler, Brazier, Bread oven, Campfire, Candelabra, Cauldron, Chandelier stand, Crystal cluster, Dragon lamp, Fairy lights, Firefly cage, Fireplace, Gas lamp, Glow jar, Grinning pumpkin, Incense burner, Jellyfish lamp, Lamp post, Lava lamp, Mirror ball, Model lighthouse, Moon lamp, Mushroom log, Neon sign, Oil lamp, Paper lantern, Samovar, Small kiln, Spotlight, Standing lamp, Star lamp, Storm lantern, Stove, Sun lamp, Table lamp, Tall candle, Tea lights, Terrarium, Torch stand, Tulip lamp
+Abacus, Altar, Amphora, Angel statue, Anvil, Armchair, Armillary, Bamboo, Bar stool, Barrel, Barrel chair, Basket, Bathtub, Bean poles, Beanbag, Bed, Bedroll, Bellows, Bench, Bicycle, Billiard table, Bird bath, Birdcage, Blackboard, Bookcase, Buffer stop, Bunk bed, Bust, Butter churn, Cactus, Cairn, Camp chair, Card table, Cat statue, Catapult, Cello, Chair, Chaise longue, Chess table, Chest of drawers, Chopping block, Coal bunker, Coat stand, Copper still, Coral, Corner shelf, Cot, Cradle, Crate, Daybed, Deckchair, Dining car table, Diving suit, Dog house, Doll's house, Dragon statue, Driftwood, Driving wheel, Drop-leaf table, Drum, Easel, Figurehead, Filing cabinet, Flower cart, Flower pot, Flytrap, Folding screen, Footstool, Fountain, Four-poster bed, Garden arch, Garden fence, Garden gnome, Garden swing, Garden urn, Gargoyle, Glass cabinet, Glass table, Globe, Gong, Gramophone, Grindstone, Hammock, Hamper, Harp, Hat boxes, Headstone, Herb planter, High chair, High-backed chair, Horse head, Ice box, Ice cream cart, Iron gate, Ivy pillar, Jukebox, Ladder shelf, Lavender, Leaping fish, Lectern, Letter box, Lily bowl, Little carousel, Little tent, Little tree, Locker, Log seat, Long clock, Long-faced stone, Loom, Loveseat, Luggage trolley, Lute, Mangle, Maypole, Microscope, Milk churn, Moss ball, Nest bed, Night stand, Obelisk, Old anchor, Orange tree, Orrery, Owl statue, Pantry, Parasol, Pew, Piano stool, Picnic table, Pillar, Pinball table, Pipe organ, Plate camera, Plate dresser, Platform bench, Plinth, Points levers, Potted fern, Potted palm, Potter's wheel, Printing press, Pumpkins, Puppet theatre, Rocking chair, Rocking horse, Rose bush, Round table, Rowing boat, Rug, Rune stone, Sacks, Safe, Sandcastle, Scarecrow, See-saw, Sewing machine, Shelf, Ship's cannon, Ship's wheel, Shop counter, Shop scales, Side table, Signal arm, Signpost, Sink, Skittles, Sled, Sleeping berth, Sleigh bed, Snake plant, Snow figure, Sofa, Sphinx, Spindle chair, Spinning wheel, Standing mirror, Step ladder, Stone hand, Stone lion, Stone turtle, Stool, Straw hive, Strongbox, Suit of armour, Suitcases, Sundial, Sunflowers, Table, Teaching skeleton, Telephone box, Telescope, Throne, Ticket booth, Ticket machine, Tiered fountain, Toadstool seat, Tool box, Topiary, Totem, Toy windmill, Train set, Travelling trunk, Tulips, Turnstile, Typewriter, Umbrella stand, Upright piano, Urn, Vanity, Vase, Wardrobe, Washstand, Washtub, Water crane, Water pump, Weather vane, Wheat sheaf, Wheelbarrow, Wine press, Wine rack, Wing chair, Wishing well, Woodpile, Work table, Workbench, Writing desk, Xylophone
 
 </details>
 
 
-<details><summary>For the wall (36)</summary>
+<details><summary>Gives light (52)</summary>
 
-Antlers, Banner, Barometer, Calendar, Cat portrait, Coat hooks, Crossed oars, Crossed swords, Cuckoo clock, Dartboard, Framed map, Horseshoe, Hung guitar, Key rack, Landscape, Little anchor, Modern painting, Mounted head, Painted plates, Painted tiles, Painted window, Paper fan, Paper garland, Pinned butterflies, Portrait, Round mirror, Sampler, Seascape, Spice rack, Still life, Tapestry, Wall clock, Wall masks, Wall shelf, Wall sun, Wreath
+Aquarium, Bakers' Cross lamp, Ballroom lamp, Beacon, Boiler, Brazier, Bread oven, Campfire, Candelabra, Cauldron, Chandelier stand, Claybank lamp, Crystal cluster, Dragon lamp, Fairy lights, Firefly cage, Fireplace, Gas lamp, Glasshouse lamp, Glow jar, Grinning pumpkin, Hollowroot lamp, Incense burner, Jellyfish lamp, Lamp post, Lantern Halt lamp, Lava lamp, Long Water lamp, Mirror ball, Model lighthouse, Moon lamp, Mushroom log, Neon sign, Oil lamp, Paper lantern, Samovar, Seedling Road lamp, Small kiln, Spotlight, Standing lamp, Star Stair lamp, Star lamp, Storm lantern, Stove, Sun lamp, Table lamp, Tall candle, Tea lights, Terrarium, The Last Stop's lamp, Torch stand, Tulip lamp
 
 </details>
 
 
-<details><summary>Treasure (123)</summary>
+<details><summary>For the wall (41)</summary>
+
+Antlers, Banner, Barometer, Calendar, Carriage window, Cat portrait, Coat hooks, Crossed oars, Crossed swords, Cuckoo clock, Dartboard, Framed map, Headboard, Horseshoe, Hung guitar, Key rack, Landscape, Little anchor, Modern painting, Mounted head, Painted plates, Painted tiles, Painted window, Paper fan, Paper garland, Pinned butterflies, Portrait, Round mirror, Sampler, Seascape, Spice rack, Station clock, Station sign, Still life, Tapestry, Timetable, Wall clock, Wall masks, Wall shelf, Wall sun, Wreath
+
+</details>
+
+
+<details><summary>Treasure (129)</summary>
 
 | Treasure | Label |
 |---|---|
@@ -973,6 +1131,8 @@ Antlers, Banner, Barometer, Calendar, Cat portrait, Coat hooks, Crossed oars, Cr
 | Great cog | Somewhere, something has stopped. |
 | Great feather | You would rather not meet the rest of it. |
 | Great key | Nine doors tried so far. |
+| Guard's cap | It still expects to be saluted. |
+| Guard's whistle | Everybody in the room will look up. Even now. |
 | Hand bell | Rings once, to be polite. |
 | Hand mirror | Prefers its own reflection. |
 | Harmonica | Tastes of trains. |
@@ -987,6 +1147,8 @@ Antlers, Banner, Barometer, Calendar, Cat portrait, Coat hooks, Crossed oars, Cr
 | Jack-in-the-box | Turn the handle. Go on. |
 | Jug | The face changes with what you pour. |
 | Kaleidoscope | It never shows the same thing. It checked. |
+| Left glove | The right one is still looking for it. |
+| Little night engine | Wind it up and it goes ten stops. |
 | Locket | The picture inside looks like you. |
 | Magnifying glass | Everything is a clue if you hold it close. |
 | Maracas | Seeds, probably. |
@@ -1044,6 +1206,7 @@ Antlers, Banner, Barometer, Calendar, Cat portrait, Coat hooks, Crossed oars, Cr
 | Teapot | It pours without a drip. Guard it with your life. |
 | Teddy bear | Saw everything, with the one eye. |
 | Tiara | For balls, weddings and digging. |
+| Ticket punch | The holes are star-shaped. Nobody ever noticed. |
 | Tin duck | Unsinkable. Tested on purpose. |
 | Tin man | Wind him and he walks to the door. |
 | Top hat | Do not put your hand in. The rabbit has been through a lot. |
@@ -1051,6 +1214,7 @@ Antlers, Banner, Barometer, Calendar, Cat portrait, Coat hooks, Crossed oars, Cr
 | Toy boat | Captain of the bath, retired. |
 | Toy train | Four minutes late, for ever. |
 | Trilobite | Everybody's great-great-uncle. |
+| Unused ticket | Not valid on weekdays. Not valid on any other day. |
 | Violin | Second, third and first have never been found. |
 | Wishbone | The bigger half won. |
 | Yo-yo | Comes back, eventually. |
@@ -1125,20 +1289,20 @@ Antlers, Banner, Barometer, Calendar, Cat portrait, Coat hooks, Crossed oars, Cr
 13. Say hello along Orchard Street, east past the coach
 14. Build a coop or a barn, and bring home an animal
 15. Build a furnace and smelt something
-16. Fell a tree and plant a better seed on its old roots
-17. Send a root below 80 metres
-18. Mend the gorge bridge at the far east end
-19. Make a fishing rod and land something
-20. Host a Sunday supper at the coach
-21. Settle what sleeps under the old kiln in the delta
-22. Help Ivo bring back the night service
-23. Ride the night train to the end of the line
-24. Walk past the glass desert. Nobody knows what is there
-25. Take something you carry past what the bench can make, at the forge
-26. Wake an elder in a deep room, and beat it
-27. Bring up star iron from below 200 metres
-28. Breed seeds strong enough to reach the heart of the orchard
-29. Bring something you carry to tier 25
+16. Help Ivo bring back the night service. He is at the home stop
+17. Fell a tree and plant a better seed on its old roots
+18. Send a root below 80 metres
+19. Mend the gorge bridge at the far east end
+20. Make a fishing rod and land something
+21. Host a Sunday supper at the coach
+22. Settle what sleeps under the old kiln in the delta
+23. Walk past the glass desert. Nobody knows what is there
+24. Take something you carry past what the bench can make, at the forge
+25. Wake an elder in a deep room, and beat it
+26. Bring up star iron from below 200 metres
+27. Breed seeds strong enough to reach the heart of the orchard
+28. Bring something you carry to tier 25
+29. Ride the night train to the end of the line
 30. And then to tier 50
 31. Hang copper lanterns along the path
 
@@ -1247,8 +1411,8 @@ Antlers, Banner, Barometer, Calendar, Cat portrait, Coat hooks, Crossed oars, Cr
 
 ## How this was counted
 
-Every number here comes from version 0.9.5 of the game, counted by a program that runs the game's own code. When the game changes, the same program writes this page again.
+Every number here comes from version 0.9.6 of the game, counted by a program that runs the game's own code. When the game changes, the same program writes this page again.
 - Counted: bosses, creatures, items, recipes, rooms' names and kinds, biomes, gear costs, events. These are exact.
-- Measured: what a room holds and how far apart rooms lie (21,426 rooms in eight valleys), how fast roots find a room (132 trees), and how many places you visit before you have seen everything (five valleys played out with the game's own dice).
+- Measured: what a room holds and how far apart rooms lie (42,235 rooms in eight valleys), how fast roots find a room (132 trees), and how many places you visit before you have seen everything (five valleys played out with the game's own dice).
 - Worked out: perfect play uses the game's own timings, such as 0.28 s for a swing, 3.1 s for a night's sleep and 2 to 5.5 s for a fish to bite. Its first step, 15 minutes to reach star iron, is an estimate.
-- Estimated: the seconds for a skilled rush and for taking your time are our guess at how people play. So are the 1 and 20 hours to the credits. Nobody has raced it yet.
+- Estimated: the seconds for a skilled rush and for taking your time are our guess at how people play. So are the 15 and 36 hours to the end of the story. Nobody has raced it yet.
