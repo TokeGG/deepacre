@@ -1,6 +1,6 @@
 # Deepacre wiki
 
-Everything in the game, counted from its own files. Version 0.9.6. The [web version](https://tokegg.github.io/deepacre/wiki/) has pictures of all of it, a search, a playtime calculator and a price list for the forge.
+Everything in the game, counted from its own files. Version 0.9.7. The [web version](https://tokegg.github.io/deepacre/wiki/) has pictures of all of it, a search, a playtime calculator and a price list for the forge.
 
 ![The valley cut open: a hollow tree, its roots and two buried rooms](wiki/hero_small.webp)
 
@@ -181,6 +181,42 @@ The story is a railway under the game: ten stops, ten lamps, three jobs at each 
 | The toll gate | Every creature you beat pays you five coins |
 | Left and right luggage | Every chest holds twice as much |
 | The porter's wings | One more jump in the air, on top of any your boots give you |
+
+
+### Crewing the train
+
+The thirty ordinary rides can be played, alone or with friends, for about three minutes each: feed the fire, mind the load, keep the lamp lit, catch the post, and choose the road at the points. The load gets there whatever happens, and you can sit inside instead. Three marks to earn: on time, load whole, half the post. Each is a stamp for the train, and all three together give a fourth ticket to pick from.
+
+| Stretch | What it pays | Where |
+|---|---|---|
+| Low arches | coins | from stop 1 |
+| Brambles | coins | from stop 3 |
+| Callers | parts | any stop |
+| Chewers | parts | any stop |
+| Coaling stage | coal and a hot pie | any stop |
+| The long gallery | coins | from stop 7 |
+| The edge | coins and bags | from stop 10 |
+| High water | bags | from stop 6 |
+| Moths | parts | any stop |
+| Under glass | bags | from stop 4 |
+| The post | bags | any stop |
+| The roots | bags | from stop 9 |
+| The flour store | bags | from stop 2 |
+| The slip | coins | from stop 5 |
+| The falling stair | coins | from stop 8 |
+
+
+| Part for the train | What one step does | Three steps |
+|---|---|---|
+| Firebrick | The fire burns down a seventh slower | 2 + 4 + 6 stamps |
+| Storm glass | The lamp holds out half as long again, and at the third step lights itself | 2 + 4 + 6 stamps |
+| A long net | Bags and coins come to you from further off | 2 + 4 + 6 stamps |
+| A plough | Whatever clings to her comes off a blow sooner | 2 + 4 + 6 stamps |
+| Handrails | What sweeps the train hurts a heart less | 2 + 4 + 6 stamps |
+| A bigger shovel | Every shovelful gives a quarter more fire | 2 + 4 + 6 stamps |
+| A stove in the van | One hot meal a ride: four hearts | 2 + 4 + 6 stamps |
+| Spare straps | One more strap on the load | 2 + 4 + 6 stamps |
+| The big whistle | Pull it to throw everything off its feet. It costs some fire, and less each step | 2 + 4 + 6 stamps |
 
 
 ## Bosses
@@ -1411,7 +1447,7 @@ Antlers, Banner, Barometer, Calendar, Carriage window, Cat portrait, Coat hooks,
 
 ## How this was counted
 
-Every number here comes from version 0.9.6 of the game, counted by a program that runs the game's own code. When the game changes, the same program writes this page again.
+Every number here comes from version 0.9.7 of the game, counted by a program that runs the game's own code. When the game changes, the same program writes this page again.
 - Counted: bosses, creatures, items, recipes, rooms' names and kinds, biomes, gear costs, events. These are exact.
 - Measured: what a room holds and how far apart rooms lie (42,235 rooms in eight valleys), how fast roots find a room (132 trees), and how many places you visit before you have seen everything (five valleys played out with the game's own dice).
 - Worked out: perfect play uses the game's own timings, such as 0.28 s for a swing, 3.1 s for a night's sleep and 2 to 5.5 s for a fish to bite. Its first step, 15 minutes to reach star iron, is an estimate.
