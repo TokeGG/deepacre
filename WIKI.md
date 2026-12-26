@@ -1,10 +1,10 @@
 # Deepacre wiki
 
-Everything in the game, counted from its own files. Version 0.9.7. The [web version](https://tokegg.github.io/deepacre/wiki/) has pictures of all of it, a search, a playtime calculator and a price list for the forge.
+Everything in the game, counted from its own files. Version 0.9.8. The [web version](https://tokegg.github.io/deepacre/wiki/) has pictures of all of it, a search, a playtime calculator and a price list for the forge.
 
 ![The valley cut open: a hollow tree, its roots and two buried rooms](wiki/hero_small.webp)
 
-**Contents:** [How much is in it](#how-much-is-in-it), [How long it takes](#how-long-it-takes), [The night line](#the-night-line), [Bosses](#bosses), [Creatures](#creatures), [Biomes](#biomes), [Rooms](#rooms), [Gear](#gear), [Items](#items), [Recipes](#recipes), [Furniture and treasure](#furniture-and-treasure), [Orchard and farm](#orchard-and-farm), [People, goals and events](#people-goals-and-events), [How this was counted](#how-this-was-counted)
+**Contents:** [How much is in it](#how-much-is-in-it), [How long it takes](#how-long-it-takes), [Machines](#machines), [The night line](#the-night-line), [Bosses](#bosses), [Creatures](#creatures), [Biomes](#biomes), [Rooms](#rooms), [Gear](#gear), [Items](#items), [Recipes](#recipes), [Furniture and treasure](#furniture-and-treasure), [Orchard and farm](#orchard-and-farm), [People, goals and events](#people-goals-and-events), [How this was counted](#how-this-was-counted)
 
 ## How much is in it
 
@@ -32,12 +32,21 @@ Everything in the game, counted from its own files. Version 0.9.7. The [web vers
 | Poses drawn for each | 13 |  |
 
 
+### Machines
+
+| What | How many | How that is made up |
+|---|---|---|
+| Kinds of machine | 19 | nine for the yard, the trees and the rock, and ten you set down where you like |
+| Things to improve | 41 | how quick, how far, and one thing more |
+| Steps | 410 | ten to each |
+
+
 ### Items
 
 | What | How many | How that is made up |
 |---|---|---|
-| Items to carry | 126 | 15 rock and ore, 19 bars and parts, 6 off creatures, 9 boss trophies, 9 rare finds, 8 seeds and pips, 11 crops and farm goods, 6 fish and bait, 11 food, 15 things you set down, 17 keepsakes and special things |
-| Recipes | 113 | at 11 pages of the bench |
+| Items to carry | 139 | 15 rock and ore, 19 bars and parts, 6 off creatures, 9 boss trophies, 9 rare finds, 8 seeds and pips, 11 crops and farm goods, 6 fish and bait, 14 food, 10 machines you set down, 15 things you set down, 17 keepsakes and special things |
+| Recipes | 126 | at 11 pages of the bench |
 | Charm names | 8,000 | 12 powers, 5 grades |
 
 
@@ -92,7 +101,7 @@ Everything in the game, counted from its own files. Version 0.9.7. The [web vers
 | Crops | 7 |  |
 | Fish | 5 |  |
 | Trees to plant | 3 |  |
-| Story goals | 31 |  |
+| Story goals | 33 |  |
 | Looks for your own character | 9.6 × 10^23 | 18 things to change |
 
 
@@ -141,6 +150,33 @@ What a full set of gear takes:
 | Meals eaten while hurt | 968 | 0.3 | 0.5 | 2 |
 | Things made and forged | 4,722 | 0.1 | 0.3 | 1 |
 | Nights slept to turn the day | 97 | 8.1 | 45 | 0 |
+
+
+## Machines
+
+Nineteen kinds work by themselves, out of the shared chest and back into it. Every kind starts slow, and each thing about it can be improved in ten steps. The bench goes to step 2 at first, and one further for every lamp lit on the night line.
+
+| Machine | What it does | What improves, at first and after ten steps |
+|---|---|---|
+| Sorting arm | Packs the shared chest tighter, so that it holds more of everything. | Neater stacks: 1.2 times the room to 3.2 times the room |
+| Market barrow | Sells whatever the shared chest is nearly full of, so that nothing has to stop. The coins go to everybody. | Rounder wheels: every 15.0 s to every 2.3 s; Better patter: 50% of the market's price to 100% of the market's price |
+| Kitchen hand | Cooks one dish over and over, out of the shared chest. You say which. | Sharper knives: every 40.0 s to every 6.0 s; Nothing thrown away: nothing to 40 in 100 cost nothing |
+| Stone crusher | Breaks spare stone into sand, and now and then finds something in it. | Harder jaws: every 12.0 s to every 1.8 s; Closer look: 4 in 100 hold a find to 34 in 100 hold a find |
+| Cog cutter | Cuts bars into cogs, and into rails if you ask it to. | Sharper wheel: every 24.0 s to every 3.6 s; Finer cuts: nothing to 40 in 100 cost nothing |
+| Root drill | Mines the nearest ore in reach and sends it to the shared chest. | Quicker bit: every 10.0 s to every 1.5 s; Longer arm: 3 tiles to 13 tiles; Finer teeth: nothing to 50 in 100 give one more |
+| Steam engine | Burns coal, and every other machine runs quicker while it does. | More steam: 15% quicker machines to 65% quicker machines; Lagged pipes: nothing to each coal lasts 200% longer |
+| Eel trap | Fishes by itself. It has to stand beside water. | Wider mouth: every 60 s to every 9.0 s; Better bait: nothing to 50 in 100 are better fish |
+| Field hand | Harvests ripe garden beds and sows them again. | Quicker fingers: every 10.0 s to every 1.5 s; A longer round: 2 beds to 26 beds; Clean picking: nothing to 50 in 100 give one more |
+| Brick oven | Bakes spare clay into bricks and spare sand into glass. | Better draught: every 20.0 s to every 3.0 s; Thicker walls: nothing to 40 in 100 cost nothing |
+| Pear picker | Picks a tree's ripe fruit into the shared chest. | Lighter step: every 15.0 s to every 2.3 s; Soft gloves: nothing to 50 in 100 give one more |
+| Copper press | Turns spare copper into fittings. | Heavier wheel: every 12.0 s to every 1.8 s; Waxed dies: nothing to 40 in 100 cost nothing |
+| Sawyer | Fells the wild trees near it. They grow back in a day. | Longer saw: every 30.0 s to every 4.5 s; Longer walk: 20 steps each way to 80 steps each way; Straight cuts: nothing to 50 in 100 give one more |
+| Self-feeding hopper | Smelts spare ore into bars. | Bigger bellows: every 20.0 s to every 3.0 s; Hotter fire: copper bar to copper bar, iron bar, silver bar, star bar; Tighter lid: nothing to 40 in 100 cost nothing |
+| Snare | Set it in a room below. It takes hide, carapace or essence, whichever lives there, and more of it further down. | Lighter trigger: every 90 s to every 13.5 s; Wider net: nothing to 50 in 100 give one more |
+| Water loom | Weaves spare fiber and wool. | Smoother shuttles: every 24.0 s to every 3.6 s; More to weave: bolt of cloth to bolt of cloth, rope, candle, dye; No loose ends: nothing to 40 in 100 cost nothing |
+| Sprinkler | Keeps a tree or the garden beds watered. | Bone meal in the water: nothing to 40% quicker growth |
+| Farmhand | Fills the trough and gathers from your animals before you are up. | More patience: 2 animals to 12 animals; Warm hands: nothing to 50 in 100 give one more |
+| Relic tumbler | Turns a fossil and a heap of stone over and over, until there is a relic. | Finer grit: every 180 s to every 27.0 s; Slower drum: nothing to 40 in 100 cost nothing |
 
 
 ## The night line
@@ -697,7 +733,7 @@ About 429 in a new valley and about 98 more with every country. 19,997 of 20,000
 
 ## Items
 
-126 things to carry.
+139 things to carry.
 
 ### Rock and ore
 
@@ -842,9 +878,28 @@ About 429 in a new valley and about 98 more with every country. 19,997 of 20,000
 | Cheese | Make it from 2 milk and 1 brine salt | 8 |
 | Pear pie | Make it from 1 egg, 4 ring pear pips and 3 wheat | 12 |
 | Truffle stew | Make it from 3 night beans, 1 ribbon eel and 1 truffle | 22 |
+| Lantern chowder | Make it from 2 night beans, 2 lantern fry and 1 milk | 16 |
+| Moonfish supper | Make it from 2 berries, 1 moonfish and 1 brine salt | 18 |
+| Skate and squash | Make it from 1 pumpkin and 1 sand skate | 18 |
 | Honey cake | Make it from 2 eggs, 2 honey, 1 milk and 4 wheat | 20 |
 | Root tonic | Make it from 4 glowcaps, 1 honey and 1 melon. Ivo sells it for 30 coins. Chests | not sold |
 | Picnic basket | Make it from 4 berries, 2 bread and 4 fiber | not sold |
+
+
+### Machines you set down
+
+| Item | Where it comes from | Sells for |
+|---|---|---|
+| Stone crusher | Make it from 4 copper fittings, 6 iron and 30 stone | not sold |
+| Brick oven | Make it from 16 bricks, 2 cogs and 3 iron bars | not sold |
+| Cog cutter | Make it from 4 cogs, 6 copper fittings and 4 iron bars | not sold |
+| Sawyer | Make it from 2 cogs, 2 iron bars and 20 wood | not sold |
+| Eel trap | Make it from 1 iron bar, 2 rope and 12 wood | not sold |
+| Snare | Make it from 4 hide, 2 iron bars and 3 rope | not sold |
+| Relic tumbler | Make it from 1 root amber, 8 cogs, 4 glass and 4 silver bars | not sold |
+| Kitchen hand | Make it from 10 bricks, 4 cogs, 2 glass and 2 iron bars | not sold |
+| Market barrow | Make it from 2 bolt of cloth, 4 cogs, 4 copper bars and 20 wood | not sold |
+| Steam engine | Make it from 20 bricks, 10 cogs, 10 iron bars and 2 enamel panels | not sold |
 
 
 ### Things you set down
@@ -893,7 +948,7 @@ About 429 in a new valley and about 98 more with every country. 19,997 of 20,000
 
 ## Recipes
 
-113 of them.
+126 of them.
 
 <details><summary>Tools (15)</summary>
 
@@ -961,22 +1016,32 @@ About 429 in a new valley and about 98 more with every country. 19,997 of 20,000
 </details>
 
 
-<details><summary>Machines (12)</summary>
+<details><summary>Machines (22)</summary>
 
 | Makes | From | What for |
 |---|---|---|
-| Sorting arm | 3 copper and 4 wood | Packs the shared chest tight. It holds twice as much |
+| Sorting arm | 3 copper and 4 wood | Packs the shared chest tighter, so it holds more |
 | Copper press | 6 copper, 10 stone and 4 wood | Turns spare copper into fittings |
 | Furnace | 8 clay, 6 coal and 24 stone | Opens the furnace: bars, brick and glass |
 | Kitchen stove | 6 copper, 10 stone and 6 wood | Opens the stove: food that does you good |
 | Loom | 6 fiber, 4 copper fittings and 20 wood | Opens the loom: cloth, rope and dye |
 | Potter's kiln | 16 bricks, 8 clay and 2 iron bars | Opens the kiln: enamel, lanterns and glazes |
-| Self-feeding hopper | 10 bricks, 2 cogs and 4 iron bars | Smelts spare ore into bars by itself |
-| Water loom | 4 cogs, 3 iron bars and 20 wood | Weaves spare fiber and wool into cloth |
-| Field hand | 6 copper fittings, 4 iron and 8 wood | Harvests and re-sows every garden bed |
+| Self-feeding hopper | 10 bricks, 2 cogs and 4 iron bars | Smelts spare copper by itself, and later the rest |
+| Water loom | 4 cogs, 3 iron bars and 20 wood | Weaves spare fiber into cloth, and later more |
+| Field hand | 6 copper fittings, 4 iron and 8 wood | Harvests and re-sows your garden beds |
 | Pear picker | 2 copper and 4 wood | One tree's fruit, picked for you |
 | Sprinkler | 4 copper and 2 fiber | Keeps a tree or the beds watered |
 | Root drill | 8 copper, 6 stone and 6 wood | Set it by ore, and it mines it for you |
+| Stone crusher | 4 copper fittings, 6 iron and 30 stone | Spare stone into sand, and finds in the rubble |
+| Sawyer | 2 cogs, 2 iron bars and 20 wood | Fells wild trees near it for wood |
+| Eel trap | 1 iron bar, 2 rope and 12 wood | Fishes by itself, beside water |
+| Snare | 4 hide, 2 iron bars and 3 rope | Hide, carapace or essence, from a room below |
+| Brick oven | 16 bricks, 2 cogs and 3 iron bars | Bakes spare clay and sand into brick and glass |
+| Cog cutter | 4 cogs, 6 copper fittings and 4 iron bars | Cuts bars into cogs, and rails if you ask |
+| Kitchen hand | 10 bricks, 4 cogs, 2 glass and 2 iron bars | Cooks one dish for you, over and over |
+| Market barrow | 2 bolt of cloth, 4 cogs, 4 copper bars and 20 wood | Sells what the shared chest is nearly full of |
+| Relic tumbler | 1 root amber, 8 cogs, 4 glass and 4 silver bars | Fossils and stone into relics, slowly |
+| Steam engine | 20 bricks, 10 cogs, 10 iron bars and 2 enamel panels | Burns coal. Every other machine runs quicker |
 
 </details>
 
@@ -1042,7 +1107,7 @@ About 429 in a new valley and about 98 more with every country. 19,997 of 20,000
 </details>
 
 
-<details><summary>Stove (11)</summary>
+<details><summary>Stove (14)</summary>
 
 | Makes | From | What for |
 |---|---|---|
@@ -1055,6 +1120,9 @@ About 429 in a new valley and about 98 more with every country. 19,997 of 20,000
 | Pumpkin soup | 3 night beans, 1 milk and 1 pumpkin | Five hearts, and quick digging |
 | Pear pie | 1 egg, 4 ring pear pips and 3 wheat | Six hearts |
 | Truffle stew | 3 night beans, 1 ribbon eel and 1 truffle | Eight hearts, and a stronger arm |
+| Lantern chowder | 2 night beans, 2 lantern fry and 1 milk | Five hearts, and a longer light |
+| Moonfish supper | 2 berries, 1 moonfish and 1 brine salt | Seven hearts, and better luck |
+| Skate and squash | 1 pumpkin and 1 sand skate | Seven hearts, and a thicker skin |
 | Honey cake | 2 eggs, 2 honey, 1 milk and 4 wheat | All hearts. Everybody likes it |
 | Root tonic | 4 glowcaps, 1 honey and 1 melon | All hearts, at once |
 
@@ -1065,12 +1133,12 @@ About 429 in a new valley and about 98 more with every country. 19,997 of 20,000
 
 | Makes | From | What for |
 |---|---|---|
-| Garden bench | 1 copper fitting and 8 wood | Sit on it |
-| Flower box | 2 clay, 1 flax seed and 4 wood |  |
-| Banner | 1 bolt of cloth, 1 dye and 2 wood |  |
-| Glass lamp | 1 candle, 2 glass and 1 iron bar | Lights itself at dusk |
-| Topiary | 2 clay, 6 fiber and 4 wood |  |
-| Stone eel | 1 river pearl and 40 stone |  |
+| Garden bench | 1 copper fitting and 8 wood | Sit on it, and it mends you |
+| Flower box | 2 clay, 1 flax seed and 4 wood | Beds grow 2% quicker for each, up to ten |
+| Banner | 1 bolt of cloth, 1 dye and 2 wood | The market pays 1% more for each, up to ten |
+| Glass lamp | 1 candle, 2 glass and 1 iron bar | Machines run 1% quicker for each, up to ten |
+| Topiary | 2 clay, 6 fiber and 4 wood | Bushes give 3% more fiber for each, up to ten |
+| Stone eel | 1 river pearl and 40 stone | 2 in 100 more fish in pairs for each, up to ten |
 
 </details>
 
@@ -1308,7 +1376,7 @@ Antlers, Banner, Barometer, Calendar, Carriage window, Cat portrait, Coat hooks,
 | Sella | Seed keeper | puff plum pip, wick fig pip, berries, pumpkin, glowcap |
 
 
-<details><summary>31 story goals</summary>
+<details><summary>33 story goals</summary>
 
 1. Say hello to Nel by the farm path
 2. Plant the pip in any patch of turned soil
@@ -1325,22 +1393,24 @@ Antlers, Banner, Barometer, Calendar, Carriage window, Cat portrait, Coat hooks,
 13. Say hello along Orchard Street, east past the coach
 14. Build a coop or a barn, and bring home an animal
 15. Build a furnace and smelt something
-16. Help Ivo bring back the night service. He is at the home stop
-17. Fell a tree and plant a better seed on its old roots
-18. Send a root below 80 metres
-19. Mend the gorge bridge at the far east end
-20. Make a fishing rod and land something
-21. Host a Sunday supper at the coach
-22. Settle what sleeps under the old kiln in the delta
-23. Walk past the glass desert. Nobody knows what is there
-24. Take something you carry past what the bench can make, at the forge
-25. Wake an elder in a deep room, and beat it
-26. Bring up star iron from below 200 metres
-27. Breed seeds strong enough to reach the heart of the orchard
-28. Bring something you carry to tier 25
-29. Ride the night train to the end of the line
-30. And then to tier 50
-31. Hang copper lanterns along the path
+16. Gear a machine up a step: stand by it, or ask at the crafting bench
+17. Help Ivo bring back the night service. He is at the home stop
+18. Fell a tree and plant a better seed on its old roots
+19. Send a root below 80 metres
+20. Mend the gorge bridge at the far east end
+21. Make a fishing rod and land something
+22. Host a Sunday supper at the coach
+23. Settle what sleeps under the old kiln in the delta
+24. Walk past the glass desert. Nobody knows what is there
+25. Take something you carry past what the bench can make, at the forge
+26. Raise steam: build a steam engine, and every machine runs quicker
+27. Wake an elder in a deep room, and beat it
+28. Bring up star iron from below 200 metres
+29. Breed seeds strong enough to reach the heart of the orchard
+30. Bring something you carry to tier 25
+31. Ride the night train to the end of the line
+32. And then to tier 50
+33. Hang copper lanterns along the path
 
 </details>
 
@@ -1447,7 +1517,7 @@ Antlers, Banner, Barometer, Calendar, Carriage window, Cat portrait, Coat hooks,
 
 ## How this was counted
 
-Every number here comes from version 0.9.7 of the game, counted by a program that runs the game's own code. When the game changes, the same program writes this page again.
+Every number here comes from version 0.9.8 of the game, counted by a program that runs the game's own code. When the game changes, the same program writes this page again.
 - Counted: bosses, creatures, items, recipes, rooms' names and kinds, biomes, gear costs, events. These are exact.
 - Measured: what a room holds and how far apart rooms lie (42,235 rooms in eight valleys), how fast roots find a room (132 trees), and how many places you visit before you have seen everything (five valleys played out with the game's own dice).
 - Worked out: perfect play uses the game's own timings, such as 0.28 s for a swing, 3.1 s for a night's sleep and 2 to 5.5 s for a fish to bite. Its first step, 15 minutes to reach star iron, is an estimate.
